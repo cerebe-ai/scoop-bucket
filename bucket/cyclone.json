@@ -1,19 +1,19 @@
 {
-    "version": "9.27.0",
+    "version": "9.28.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cerebe-ai/cerebe/releases/download/v9.27.0/cyclone_9.27.0_windows_amd64.zip",
+            "url": "https://github.com/cerebe-ai/cerebe/releases/download/v9.28.0/cyclone_9.28.0_windows_amd64.zip",
             "bin": [
                 "cyclone.exe"
             ],
-            "hash": "d27dc7e7495a74da2a5d6348ab453fcbfed37666fba71ecc317f8c9a24936fd1"
+            "hash": "a94b186878987b8dccb1c9b8a9a2bba174575f894811127be450c2916f9d4e40"
         },
         "arm64": {
-            "url": "https://github.com/cerebe-ai/cerebe/releases/download/v9.27.0/cyclone_9.27.0_windows_arm64.zip",
+            "url": "https://github.com/cerebe-ai/cerebe/releases/download/v9.28.0/cyclone_9.28.0_windows_arm64.zip",
             "bin": [
                 "cyclone.exe"
             ],
-            "hash": "a4f2f856f355835478d6302c279a3b1b75f2be98b25445d7300bae068badb374"
+            "hash": "8075c6136f8c8c174946fe85ae1bc6778a93243c11e309d08072af0832a33597"
         }
     },
     "homepage": "https://cerebe.ai",
