@@ -1,19 +1,19 @@
 {
-    "version": "9.34.0",
+    "version": "9.35.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cerebe-ai/cerebe/releases/download/v9.34.0/cerebe_9.34.0_windows_amd64.zip",
+            "url": "https://github.com/cerebe-ai/cerebe/releases/download/v9.35.0/cerebe_9.35.0_windows_amd64.zip",
             "bin": [
                 "cerebe.exe"
             ],
-            "hash": "b2ec38d044022456ff03abb66d3f5adefa038c3102cc11032efd8bb5bd853a84"
+            "hash": "9ded7c8b9ee68f0e5b16cf4ced1f46bbb901cbcc6acb75012e7af4e231bb7116"
         },
         "arm64": {
-            "url": "https://github.com/cerebe-ai/cerebe/releases/download/v9.34.0/cerebe_9.34.0_windows_arm64.zip",
+            "url": "https://github.com/cerebe-ai/cerebe/releases/download/v9.35.0/cerebe_9.35.0_windows_arm64.zip",
             "bin": [
                 "cerebe.exe"
             ],
-            "hash": "d3b4d33355e223b442a1460f21d4f34394b1614e72a81fa44976255f6d7b8cea"
+            "hash": "342642b0728ef38c3c913f64484e3092dfc4a3a36c77230b357fc5c072c7e410"
         }
     },
     "homepage": "https://cerebe.ai",
